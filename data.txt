@@ -1,0 +1,6 @@
+hello world
+welcome to python
+welcome to python
+welcome to python
+Learning File Handling
+Learning File Handling
